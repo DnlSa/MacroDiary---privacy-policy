@@ -5,92 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - MacroDiary</title>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #f9f9f9;
-        }
-        .container {
-            background: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-        h1 {
-            color: #111;
-            border-bottom: 2px solid #eaeaea;
-            padding-bottom: 10px;
-            font-size: 2rem;
-        }
-        h3 {
-            color: #222;
-            margin-top: 30px;
-            font-size: 1.3rem;
-        }
-        p, li {
-            font-size: 1rem;
-            color: #444;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .date {
-            font-style: italic;
-            color: #666;
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { color: #2e7d32; border-bottom: 2px solid #e8f5e9; padding-bottom: 10px; }
+        h2 { color: #388e3c; margin-top: 30px; }
+        h3 { color: #43a047; }
+        .last-updated { font-style: italic; color: #666; margin-bottom: 30px; }
+        .highlight-box { background-color: #f1f8e9; border-left: 5px solid #8bc34a; padding: 15px; margin: 20px 0; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        footer { margin-top: 50px; font-size: 0.9em; color: #777; text-align: center; border-top: 1px solid #eee; padding-top: 20px; }
     </style>
 </head>
 <body>
 
-<div class="container">
     <h1>Informativa sulla Privacy di MacroDiary</h1>
-    <p class="date">Ultimo aggiornamento: Giugno 2026</p>
+    <p class="last-updated">Ultimo aggiornamento: 27 Maggio 2024</p>
 
-    <p>La presente Informativa sulla Privacy descrive le modalità con cui <strong>MacroDiary</strong> gestisce e tutela i dati degli utenti. L'applicazione è progettata mettendo al primo posto la riservatezza e il controllo totale dei dati da parte dell'utente.</p>
+    <p>La presente Informativa sulla privacy descrive come <strong>MacroDiary</strong> ("l'App") raccoglie, utilizza e protegge i tuoi dati. La tua privacy è la nostra priorità: l'App è progettata per operare principalmente in modalità locale, minimizzando la trasmissione di dati a server esterni.</p>
 
-    <h3>1. Tipologia di dati e Archiviazione Locale</h3>
-    <p>L'applicazione funziona come un client locale ("guscio"). <strong>Non raccoglie, non memorizza e non condivide</strong> alcun dato personale, biometrico, sanitario o diario alimentare dell'utente su server di nostra proprietà. Tutti i dati inseriti (inclusi i pasti, i macronutrienti e gli obiettivi) vengono salvati esclusivamente nella memoria locale del dispositivo dell'utente in modo sicuro.</p>
+    <div class="highlight-box">
+        <strong>Punto Chiave:</strong> MacroDiary non vende i tuoi dati a terzi. La maggior parte delle tue informazioni personali (peso, pasti, obiettivi) rimane memorizzata esclusivamente sul tuo dispositivo.
+    </div>
 
-    <h3>2. Gestione delle API Key e Servizi di Terze Parti</h3>
-    <p>L'utente ha la possibilità di configurare le proprie chiavi API personali per usufruire delle funzionalità di Intelligenza Artificiale.</p>
+    <h2>1. Dati Raccolti</h2>
+    <h3>Dati forniti dall'utente (Dati Sensibili)</h3>
     <ul>
-        <li>Le chiavi API e gli indirizzi dei server inseriti vengono salvati esclusivamente in locale sul dispositivo.</li>
-        <li>Le richieste IA vengono inviate dall'app <strong>direttamente</strong> agli endpoint configurati dall'utente (es. OpenAI, Anthropic, o server Ollama locale), senza alcuna intermediazione da parte nostra.</li>
-        <li>Interagendo con tali servizi, i dati relativi ai prompt inviati saranno soggetti alle rispettive policy sulla privacy, che ti invitiamo a consultare:
-            <ul>
-                <li><a href="https://openai.com/privacy/" target="_blank" rel="noopener">Informativa sulla Privacy di OpenAI</a></li>
-                <li><a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Informativa sulla Privacy di Anthropic</a></li>
-            </ul>
-        </li>
+        <li><strong>Profilo Fisico:</strong> Nome, età, sesso, peso, altezza e livello di attività fisica. Questi dati sono necessari per calcolare il metabolismo basale (TDEE) e gli obiettivi macro.</li>
+        <li><strong>Dati Nutrizionali:</strong> Alimenti consumati, orari dei pasti, apporto calorico, macro e micronutrienti, consumo di acqua.</li>
+        <li><strong>Preferenze Alimentari:</strong> Diete specifiche (vegana, keto, ecc.), allergie e intolleranze comunicate per personalizzare i suggerimenti AI.</li>
     </ul>
 
-    <h3>3. Diritti dell'utente e Cancellazione dei Dati</h3>
-    <p>Poiché non memorizziamo alcun dato su server esterni, non abbiamo la possibilità di visualizzare, modificare o cancellare i tuoi dati. L'utente ha il pieno ed esclusivo controllo delle proprie informazioni. Per eliminare definitivamente tutti i dati dall'applicazione e le API Key salvate, è sufficiente:</p>
+    <h3>Dati raccolti automaticamente tramite permessi</h3>
     <ul>
-        <li>Utilizzare la funzione di reset dentro l'app (se presente).</li>
-        <li>Cancellare i dati dell'applicazione dalle impostazioni di Android o disinstallare l'applicazione dal dispositivo.</li>
+        <li><strong>Fotocamera:</strong> Utilizzata esclusivamente per la scansione dei codici a barre e il riconoscimento del testo sulle etichette nutrizionali. Le immagini vengono elaborate localmente o inviate ai servizi di analisi AI solo su tua esplicita richiesta.</li>
+        <li><strong>Sincronizzazione Fitness (Broadcast):</strong> Se abilitata, l'App riceve dati sugli allenamenti (nome esercizio, durata, intensità) da applicazioni compatibili presenti sul dispositivo per adattare il fabbisogno calorico giornaliero.</li>
     </ul>
 
-    <h3>4. Modifiche alla presente Informativa</h3>
-    <p>Ci riserviamo il diritto di modificare questa informativa in qualsiasi momento per adeguarla a future funzionalità dell'applicazione. Eventuali modifiche saranno pubblicate su questa pagina.</p>
+    <h2>2. Elaborazione dei Dati e Intelligenza Artificiale</h2>
+    <p>MacroDiary utilizza tecnologie avanzate per offrirti un'esperienza personalizzata:</p>
+    <ul>
+        <li><strong>Analisi AI (Google Gemini, OpenAI, Anthropic):</strong> Quando richiedi un'analisi del diario o la creazione di un pasto, i dati necessari (es. pasti del giorno, allergie) vengono inviati al provider AI da te selezionato nelle impostazioni. Tali dati sono soggetti alle policy sulla privacy del rispettivo provider.</li>
+        <li><strong>Elaborazione Locale (ONNX & ObjectBox):</strong> L'App utilizza un database vettoriale locale e modelli ONNX per il riconoscimento intelligente dei cibi e la ricerca semantica. Questa elaborazione avviene interamente sul tuo dispositivo senza inviare dati al cloud.</li>
+    </ul>
 
-    <h3>5. Contatti</h3>
-    <p>Per qualsiasi domanda o chiarimento in merito alla privacy di MacroDiary, puoi contattarci all'indirizzo email: <strong>[sabellico94work@gmail.com]</strong></p>
-</div>
+    <h2>3. Servizi di Terze Parti</h2>
+    <p>Per fornire informazioni nutrizionali accurate, l'App interagisce con:</p>
+    <ul>
+        <li><strong>Open Food Facts & USDA:</strong> Le ricerche di prodotti confezionati interrogano questi database pubblici. Vengono inviati solo i termini di ricerca o il codice a barre, senza identificativi personali.</li>
+        <li><strong>Google ML Kit:</strong> Utilizzato per il riconoscimento del testo e dei codici a barre sul dispositivo.</li>
+    </ul>
+
+    <h2>4. Conservazione e Sicurezza dei Dati</h2>
+    <ul>
+        <li><strong>Archiviazione Locale:</strong> Il tuo database nutrizionale e il tuo profilo sono salvati in una memoria protetta sul tuo smartphone tramite SQLite (Room) e ObjectBox.</li>
+        <li><strong>Sicurezza:</strong> Poiché non utilizziamo un account cloud proprietario, la sicurezza dei dati dipende dalla protezione del tuo dispositivo. Ti consigliamo di utilizzare i sistemi di backup del sistema operativo (es. Google Backup) per non perdere i dati in caso di smarrimento del telefono.</li>
+    </ul>
+
+    <h2>5. Diritti dell'Utente e Cancellazione</h2>
+    <p>Hai il controllo totale sui tuoi dati:</p>
+    <ul>
+        <li><strong>Accesso e Modifica:</strong> Puoi visualizzare e modificare ogni dato inserito direttamente dalle sezioni "Diario", "Obiettivi" e "Impostazioni".</li>
+        <li><strong>Eliminazione:</strong> Puoi eliminare singoli pasti o l'intero database tramite le opzioni di reset nelle impostazioni dell'App. Disinstallando l'App, tutti i dati memorizzati localmente verranno permanentemente cancellati.</li>
+    </ul>
+
+    <h2>6. Modifiche alla Privacy Policy</h2>
+    <p>Potremmo aggiornare questa informativa periodicamente per riflettere modifiche alle funzionalità dell'App o obblighi di legge. Le modifiche saranno notificate tramite un aggiornamento dell'App o pubblicate su questo URL.</p>
+
+    <h2>7. Contatti</h2>
+    <p>Per domande o segnalazioni riguardanti la tua privacy, puoi contattare lo sviluppatore all'indirizzo email associato al profilo dello store.</p>
+
+    <footer>
+        <p>&copy; 2024 MacroDiary - Dnlsa Sviluppo Software</p>
+    </footer>
 
 </body>
 </html>
